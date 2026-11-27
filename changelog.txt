@@ -1,4 +1,9 @@
-[November 26th 2026]
+[November 27th 2026 - 2.2.6]
+
+- Added Language Picker to launcher settings
+- If you read this, hi.
+
+[November 26th 2026 - 2.2.5]
 
 - Changes required for future game updates
 - Added more love
