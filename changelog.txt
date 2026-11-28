@@ -1,3 +1,8 @@
+[November 28th 2026 - 2.2.7]
+
+- Pathing fixes for custom locations and custom folder names
+- Updater Fixes
+
 [November 27th 2026 - 2.2.6]
 
 - Added Language Picker to launcher settings

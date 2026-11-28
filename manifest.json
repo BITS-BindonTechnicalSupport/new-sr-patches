@@ -1,17 +1,17 @@
 {
   "platforms": {
     "win-x64": {
-      "latestVersion": "2.2.6",
-      "downloadUrl": "https://store-na-phx-3.gofile.io/download/direct/1e9e0f39-7f03-4369-ae79-58fb7930bad0/SupremacyLauncher.exe",
-      "sha256": "9f84af9d2cf112afe6097c9ceb9f10ea3e439b1fce0b3fe9e61ddd56352072ba"
+      "latestVersion": "2.2.7",
+      "downloadUrl": "https://store-na-phx-5.gofile.io/download/direct/e98de224-2b14-402b-8bb1-a777ab279d9e/SupremacyLauncher.exe",
+      "sha256": "ad2989812a397eb6154df1ef288560113d71375449ec299f3b088101623cfeba"
     },
     "linux-x64": {
-      "latestVersion": "2.2.6",
-      "downloadUrl": "https://store-na-phx-1.gofile.io/download/direct/01a84e83-bd63-4a1d-b908-d7c6131cf129/SupremacyLauncher",
-      "sha256": "8ac43b62f4baf577c7566529749f19907abf737b375f61946c1390b0f1c8508a"
+      "latestVersion": "2.2.7",
+      "downloadUrl": "https://store3.gofile.io/download/direct/601ee619-2b39-470e-9a5c-c3a32683f9d8/SupremacyLauncher",
+      "sha256": "f275be4568f6faf90e5cb9e16d5c55ba34134bde798da94f7c74a007c8479a80"
     }
   },
-  "latestVersion": "2.2.6",
-  "downloadUrl": "https://store-na-phx-3.gofile.io/download/direct/1e9e0f39-7f03-4369-ae79-58fb7930bad0/SupremacyLauncher.exe",
-  "sha256": "9f84af9d2cf112afe6097c9ceb9f10ea3e439b1fce0b3fe9e61ddd56352072ba"
+  "latestVersion": "2.2.7",
+  "downloadUrl": "https://store-na-phx-5.gofile.io/download/direct/e98de224-2b14-402b-8bb1-a777ab279d9e/SupremacyLauncher.exe",
+  "sha256": "ad2989812a397eb6154df1ef288560113d71375449ec299f3b088101623cfeba"
 }
