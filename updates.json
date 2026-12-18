@@ -18,5 +18,16 @@
     "filesToDelete": [],
     "sizeBytes": 1368884257,
     "sha256": "228f1f524d715ead1a91bb890683449bf5154175f0dba9cd5d826d5a4370f5b0"
+  },
+  {
+    "version": "2.2",
+    "extractTarget": "",
+    "downloadLinks": [
+      "https://store-eu-par-25.gofile.io/download/direct/8167af2c-d11d-447b-8300-c8a754c13d39/Update_1.1.7z"
+    ],
+    "filesToDelete": [],
+    "sizeBytes": 951120,
+    "sha256": "498c1676bb9ece8da5ccefcd6d4338cfd920ece42405a30bded5486ded22724c"
+
   }
 ]
